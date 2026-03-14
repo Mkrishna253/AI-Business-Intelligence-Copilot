@@ -1,0 +1,24 @@
+EDA Report
+==================================================
+Shape: (30, 6)
+Columns: ['date', 'region', 'product', 'quantity', 'profit', 'revenue']
+Missing values: {'date': 0, 'region': 0, 'product': 0, 'quantity': 0, 'profit': 0, 'revenue': 0}
+Duplicate rows: 0
+
+Best Metric Selection
+Primary metric for predicting revenue: MAE
+Reason: This is a regression problem with a continuous target. MAE is in the same unit as revenue, easy for business teams to interpret, and less sensitive to outliers than MSE.
+Secondary metrics to track: RMSE and R2.
+
+Outlier Summary
+quantity: outliers=0, bounds=(4.62, 35.62)
+profit: outliers=0, bounds=(700.00, 3100.00)
+revenue: outliers=0, bounds=(4987.50, 10887.50)
+Rows with any numeric outlier: 0
+
+Saved Visualizations
+- eda_outputs/revenue_by_region.png
+- eda_outputs/revenue_by_product.png
+- eda_outputs/correlation_heatmap.png
+- eda_outputs/revenue_trend.png
+- eda_outputs/numeric_boxplot.png
